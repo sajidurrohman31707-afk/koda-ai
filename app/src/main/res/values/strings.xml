@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Koda AI</string>
+    <string name="badge_local_only">LOCAL ONLY</string>
+    <string name="badge_admin_active">ADMIN ACTIVE</string>
+    <string name="badge_locked">LOCKED</string>
+    <string name="nav_assist">Koda</string>
+    <string name="nav_controls">Controls</string>
+    <string name="nav_bridge">PC Link</string>
+    <string name="nav_security">Security</string>
+    <string name="nav_vault">Vault</string>
+    <string name="cd_assistant_orb">Koda AI voice core. Tap to wake or authenticate.</string>
+    <string name="cd_pc_bridge_banner">Private local Wi-Fi link between phone and computer</string>
+    <string name="cd_privacy_shield">Open privacy audit details</string>
+    <string name="cd_send_command">Run local command</string>
+    <string name="cd_copy">Copy to clipboard</string>
+    <string name="cd_delete">Delete item</string>
+    <string name="cd_regenerate_pin">Generate new pairing PIN</string>
+    <string name="cd_add_note">Add private note</string>
+    <string name="cd_add_routine">Create local routine</string>
+    <string name="cd_export_notes">Export notes locally</string>
+    <string name="cd_speak_reply">Toggle spoken replies</string>
+    <string name="cd_pin_note">Pin or unpin note</string>
+    <string name="cd_toggle_done">Mark reminder done or pending</string>
+    <string name="cd_emergency_stop">Emergency Stop: lock admin mode, disable mic, and stop local PC bridge</string>
+    <string name="cd_voice_lab">Open Voice Lab to compare neural Hindi voices</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_interrupt_speech">Interrupt speaking audio immediately</string>
+</resources>
